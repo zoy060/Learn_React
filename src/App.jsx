@@ -24,7 +24,12 @@ export default function App() {
       <input type="text" name="batch" id="batch"  value={inputValue}
       onChange={handleChange}/>
       <button onClick={changeData}>Click</button> */}
+      <div className="flex flex-wrap">
+        <LoadUser />
       <LoadUser />
+      <LoadUser />
+      <LoadUser />
+      </div>
     </>
   );
 }
